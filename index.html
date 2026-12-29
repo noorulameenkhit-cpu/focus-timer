@@ -14,11 +14,27 @@
       <button data-min="5">Break 5</button>
       <button data-min="15">Long 15</button>
     </div>
-    <p id="time">25:00</p>
+    <div class="dial">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="track" cx="60" cy="60" r="54"/>
+        <circle id="ring" cx="60" cy="60" r="54" pathLength="100"/>
+      </svg>
+      <p id="time" role="timer">25:00</p>
+    </div>
     <div>
       <button id="start">Start</button>
       <button id="reset">Reset</button>
     </div>
+    <p class="hint">Space: start or pause · R: reset</p>
+    <div class="stats">
+      <p><b id="count">0</b><span>sessions today</span></p>
+      <p><b id="mins">0</b><span>minutes focused</span></p>
+    </div>
+    <form id="form">
+      <input id="task" placeholder="Add a task" maxlength="60" aria-label="New task">
+      <button>Add</button>
+    </form>
+    <ul id="tasks"></ul>
     <p id="tip">Loading tip...</p>
     <button id="newTip">New tip</button>
   </main>
